@@ -1,0 +1,185 @@
+.login__wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.login__card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgb(63, 63, 63);
+  border: 1px solid rgba(26, 111, 212, 0.1);
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.login__title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.login__logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.login__title h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  transition: color 0.3s;
+}
+
+.login__title p {
+  font-size: 14px;
+  color: #888;
+  transition: color 0.3s;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login__input {
+  background-color: #ffffff;
+  border: 2px solid #1a6fd4;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 0 8px rgba(26, 111, 212, 0.15);
+  transition: box-shadow 0.2s, border-color 0.2s, background 0.3s, color 0.3s;
+}
+
+.login__input:focus {
+  border-color: #0f4fa8;
+  box-shadow: 0 0 14px rgba(26, 111, 212, 0.35);
+}
+
+.login__button {
+  background: linear-gradient(135deg, #1a6fd4, #0f4fa8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  margin-top: 4px;
+}
+
+.login__button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.login__button:active {
+  transform: translateY(0);
+}
+
+.login__reg {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+  transition: color 0.3s;
+}
+
+.toreg {
+  color: #1a6fd4;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.toreg:hover {
+  text-decoration: underline;
+}
+
+/* Switch */
+.login__switch {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  cursor: pointer;
+}
+
+.switch__track {
+  width: 64px;
+  height: 32px;
+  background: #e0e0e0;
+  border-radius: 999px;
+  padding: 3px;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.switch__track.dark {
+  background: #3a3a5c;
+}
+
+.switch__thumb {
+  width: 26px;
+  height: 26px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.switch__thumb.dark {
+  transform: translateX(32px);
+}
+
+.switch__icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+/* Dark mode */
+.login__card.dark {
+  background: rgba(15, 15, 35, 0.85);
+  border-color: rgba(63, 164, 255, 0.2);
+  box-shadow: 0 3px 32px rgba(86, 249, 255, 0.295)
+}
+
+.login__card.dark .login__title h2 {
+  color: #ffffff;
+}
+
+.login__card.dark .login__title p {
+  color: #aaa;
+}
+
+.login__card.dark .login__input {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border-color: #3fa4ff;
+}
+
+.login__card.dark .login__input::placeholder {
+  color: #888;
+}
+
+.login__card.dark .login__reg {
+  color: #aaa;
+}
