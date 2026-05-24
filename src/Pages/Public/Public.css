@@ -1,6 +1,153 @@
-.public{
-    margin-top: 100px;
-}
 .main {
   overflow-y: auto;
+}
+
+.last__news {
+  padding: 80px 0;
+}
+
+.news__title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 40px;
+  transition: color 0.3s;
+}
+
+.news__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.news__card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid black;
+  box-shadow: 0 4px 20px rgba(26, 111, 212, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+.news__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(26, 111, 212, 0.15);
+}
+
+.card__img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #e0e8ff;
+  display: block;
+}
+
+.card__info {
+  padding: 30px;
+}
+
+.card__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.card__text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color 0.3s;
+}
+
+.card__more {
+  display: block;
+  width: calc(100% - 40px);
+  margin: 0 20px 20px;
+  background: linear-gradient(135deg, #1a6fd4, #0f4fa8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+    margin-bottom: 30px;
+}
+
+.card__more:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+
+}
+
+
+.dark .news__title {
+  color: #ffffff;
+}
+.dark{
+    background: rgb(15, 15, 35);  
+}
+.dark .news__card {
+  background: rgba(15, 15, 35, 0.85);
+  border-color: rgba(63, 164, 255, 0.2);
+}
+
+.dark .card__title {
+  color: #ffffff;
+}
+
+.dark .card__text {
+  color: #aaa;
+}
+
+
+.mini__wrapp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.card__author {
+  font-size: 12px;
+  color: #888;
+  font-weight: 500;
+}
+
+.card__author::before {
+  content: "✍️ ";
+}
+
+.card__categories {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.card__category {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(26, 111, 212, 0.1);
+  color: #1a6fd4;
+}
+
+.dark .card__author {
+  color: #aaa;
+}
+
+.dark .card__category {
+  background: rgba(63, 164, 255, 0.1);
+  color: #3fa4ff;
 }

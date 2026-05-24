@@ -13,6 +13,8 @@ function Hero() {
   const [prev, setPrev] = useState(null)
 
     const isToken = useSelector(state => state.auth.token)
+    console.log(isToken);
+    
   const navigate = useNavigate()
 
   useEffect(() => {

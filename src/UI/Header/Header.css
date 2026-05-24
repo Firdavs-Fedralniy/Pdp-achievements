@@ -125,7 +125,7 @@
   transform: translateY(0);
 }
 
-/* Switch */
+
 .header__switch {
   cursor: pointer;
   display: flex;
@@ -170,3 +170,35 @@
   object-fit: contain;
 }
 
+.bi-person-circle{
+  font-size: 30px;
+  color: rgb(0, 0, 0);
+}
+.bi-person-circle.dark{
+  font-size: 30px;
+  color: rgb(255, 255, 255);
+}
+.logout{
+    background: linear-gradient(135deg, #1a6fd4, #0f4fa8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+ padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 30px;
+}
+
+.logout:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.logout:active {
+  transform: translateY(0);
+}
+
+.header.dark .logout {
+  background: linear-gradient(135deg, #3fa4ff, #1a6fd4);
+}

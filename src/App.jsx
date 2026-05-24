@@ -9,6 +9,8 @@ import "./App.css"
 import Default from './Pages/Default/Default'
 import { useSelector } from 'react-redux'
 import ProtectedRoute from './Pages/ProtectedRoute/ProtectedRoute'
+import Profile from './Pages/Profile/Profile'
+import CreateNews from './UI/CreateNews/CreateNews'
 
 function App() {
   const isToken = useSelector(state => state.auth.token)
@@ -31,7 +33,7 @@ function App() {
       <Route path='/' element={<Default />} />
       <Route path='/login' element={<Login />} />
       <Route path='/register' element={<Register />} />
-      <Route path='/info' element={
+      <Route path='/infodetail' element={
         <ProtectedRoute>
           <InfoDetail />
         </ProtectedRoute>
@@ -41,9 +43,19 @@ function App() {
           <Public />
         </ProtectedRoute>
       } />
+         <Route path='/profile' element={
+        <ProtectedRoute role="student">
+          <Profile />
+        </ProtectedRoute>
+      } />
       <Route path='/private' element={
         <ProtectedRoute role="admin">
           <Private />
+        </ProtectedRoute>
+      } />
+      <Route path='/createnews' element={
+        <ProtectedRoute role="admin">
+          <CreateNews/>
         </ProtectedRoute>
       } />
     </Routes>
